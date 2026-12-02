@@ -4,13 +4,13 @@
 
 One installer. Two optional gameplay mods. Independent management and recovery.
 
-> **Development status:** Public beta candidate in preparation. Signed version notice and manifest verification have been tested locally; the 0.7.3 candidate and remote reinstallation still require Windows testing. Public downloads are not yet available.
+> **Development status:** Public beta candidate in preparation. Signed version notice and manifest verification have been tested locally; the 0.7.4 candidate and remote reinstallation still require Windows testing. Public downloads are not yet available.
 
 ## The collection
 
 | Component | Development version | Purpose |
 | --- | --- | --- |
-| IFZ Core Framework | 0.7.3 (candidate) | Installation, dependency management and recovery |
+| IFZ Core Framework | 0.7.4 (candidate) | Installation, dependency management and recovery |
 | Reclamation Arsenal | 0.8.6 (candidate) | Expanded equipment, combat and squad progression |
 | Outbreak Command | 1.5.8 (candidate) | Cheat menu and administrative controls |
 
