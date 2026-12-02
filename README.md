@@ -100,7 +100,7 @@ See the [compatibility guide](docs/COMPATIBILITY.md) for third-party mod authors
 
 ## Licence and credits
 
-Licensed under the [MissAstolfo Mod Collection Licence (MMCL 1.0)](LICENSE.md). Free personal gameplay and independent compatibility extensions are permitted under its terms. Redistribution and commercial use of protected project material require permission, subject to applicable law and third-party terms. Monetised gameplay footage is permitted.
+Licensed under the [MissAstolfo Mod Collection Licence (MMCL 1.1)](LICENSE.md). Free personal gameplay and independent compatibility extensions are permitted under its terms. Redistribution and commercial use of protected project material require permission, subject to applicable law and third-party terms. Monetised gameplay footage is permitted. MissAstolfo is the creator's public publishing pseudonym; all applicable rights not expressly granted are reserved, including separate commercial licensing, sale and official game integration.
 
 **Build creator and builder: MissAstolfo.**  
 AI-assisted art generation, clean-up and optimisation.
