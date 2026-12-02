@@ -16,7 +16,7 @@
 1. Back up settlement saves outside the game and save directories. Close the game and map editor.
 2. When a public release becomes available, download its installer ZIP from the official repository's [Releases](https://github.com/MissAstolfo/IFZ-Core-Framework/releases) page.
 3. Extract the entire ZIP to a normal folder. Keep the Support folder beside the launcher.
-4. Read the [project licence](../LICENSE.md) and [third-party notices](../THIRD_PARTY_NOTICES.md). Double-click **START HERE - Install.vbs**.
+4. Read the licence bundled with your version and the [third-party notices](../THIRD_PARTY_NOTICES.md). The current repository licence is [MMCL 1.1](../LICENSE.md); older development packages may still include MMCL 1.0. Double-click **START HERE - Install.vbs**.
 5. Check the automatically detected game directory, or select the correct folder with Browse. Click Install Core Framework.
 6. If BepInEx is missing, approve the official download. Setup verifies the pinned SHA-256 before installation. A complete existing loader is preserved; conflicting or partial installations require attention.
 7. After setup completes, close it and launch through Steam.
