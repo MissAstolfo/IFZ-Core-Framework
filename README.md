@@ -4,15 +4,21 @@
 
 One installer. Two optional gameplay mods. Independent management and recovery.
 
-> **Development status:** Public beta candidate in preparation. Signed version notice and manifest verification have been tested locally; the 0.7.4 candidate and remote reinstallation still require Windows testing. Public downloads are not yet available.
+> **Public beta — 2 December 2026:** Version 0.7.4-beta is the first public release. Use the bundled local packages; experimental remote reinstallation, general automatic upgrades and framework self-updating are not ready for production.
+
+## Download
+
+**[Download the Public Beta (v0.7.4-beta)](https://github.com/MissAstolfo/IFZ-Core-Framework/releases/tag/v0.7.4-beta)**
+
+In the release's Assets section, choose `IFZ_Core_Framework_0.7.4_Public_Beta_Candidate.zip`. The separate SHA-256 TXT file is for optional integrity verification. Do not download GitHub's automatically generated source-code archives for installation.
 
 ## The collection
 
-| Component | Development version | Purpose |
+| Component | Beta version | Purpose |
 | --- | --- | --- |
-| IFZ Core Framework | 0.7.4 (candidate) | Installation, dependency management and recovery |
-| Reclamation Arsenal | 0.8.6 (candidate) | Expanded equipment, combat and squad progression |
-| Outbreak Command | 1.5.8 (candidate) | Cheat menu and administrative controls |
+| IFZ Core Framework | 0.7.4 | Installation, dependency management and recovery |
+| Reclamation Arsenal | 0.8.6 | Expanded equipment, combat and squad progression |
+| Outbreak Command | 1.5.8 | Cheat menu and administrative controls |
 
 Install either gameplay mod, both, or neither. No Steam Workshop subscription is required.
 
@@ -56,8 +62,6 @@ An optional cheat menu for players who want more control over their settlement.
 Open the cheat menu with **Insert** by default in a loaded settlement. Arsenal-exclusive features require Arsenal; the rest of Outbreak works independently.
 
 ## Getting started
-
-When a public release is available:
 
 1. Download the installer ZIP from [GitHub Releases](https://github.com/MissAstolfo/IFZ-Core-Framework/releases).
 2. Back up saves, close the game and extract the entire ZIP.
