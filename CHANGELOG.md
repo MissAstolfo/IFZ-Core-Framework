@@ -1,6 +1,31 @@
 # Changelog
 
-Development builds only. These entries document the current local testing baseline, not published releases.
+Development builds only. These entries document local testing and release candidates, not published releases.
+
+## Core Framework 0.7.3 / Arsenal 0.8.6 / Outbreak 1.5.8 — Public beta candidate
+
+- Include MMCL 1.1 and third-party notices in every distribution package.
+- Update installer licence acceptance and pinned archive metadata.
+- Standalone gameplay installers require an existing BepInEx 5 loader, licence acceptance and a supported game fingerprint.
+- Retain known rollback journal pairs for the previous two gameplay versions.
+- Keep gameplay code unchanged except version labels; preserve all existing icons.
+- Version-specific signed test endpoints preserve previous signed fixtures. Remote reinstallation and Windows regression tests remain outstanding.
+
+## Core Framework 0.7.2 — Remote reinstallation test
+
+- Fixed-version signed downloads, separate approval and independent worker verification; end-to-end remote installation remains untested.
+
+## Core Framework 0.7.1 — Manifest preview
+
+- Signed package manifest validation; 7/7 signature and 9/9 synthetic parser tests passed in game.
+
+## Core Framework 0.7.0 — Signed notice preview
+
+- Pin the creator's RSA public key. Live signed GitHub notice verification passed.
+
+## Core Framework 0.6.0 — Notice preview
+
+- GitHub notice checking and initial graphical licence acceptance.
 
 ## Core Framework 0.5.0a — Simplified setup
 
