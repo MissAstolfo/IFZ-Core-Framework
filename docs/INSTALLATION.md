@@ -1,6 +1,6 @@
 # Installation and recovery
 
-> Public release pending. These instructions describe the tested Windows development package layout; no public release is available yet.
+> These instructions apply to the [0.7.4 public beta](https://github.com/MissAstolfo/IFZ-Core-Framework/releases/tag/v0.7.4-beta). Use the bundled local gameplay packages; experimental remote reinstallation remains unverified.
 
 ## Requirements
 
@@ -14,9 +14,9 @@
 ## First-time setup
 
 1. Back up settlement saves outside the game and save directories. Close the game and map editor.
-2. When a public release becomes available, download its installer ZIP from the official repository's [Releases](https://github.com/MissAstolfo/IFZ-Core-Framework/releases) page.
+2. Download `IFZ_Core_Framework_0.7.4_Public_Beta_Candidate.zip` from the official [public beta release](https://github.com/MissAstolfo/IFZ-Core-Framework/releases/tag/v0.7.4-beta) Assets section. Do not use GitHub's automatically generated source-code archives. The separate SHA-256 TXT is for optional download integrity verification.
 3. Extract the entire ZIP to a normal folder. Keep the Support folder beside the launcher.
-4. Read the licence bundled with your version and the [third-party notices](../THIRD_PARTY_NOTICES.md). The current repository licence is [MMCL 1.1](../LICENSE.md); older development packages may still include MMCL 1.0. The 0.7.4 candidate includes MMCL 1.1 in all three components. Double-click **START HERE - Install.vbs**.
+4. Read the licence bundled with your version and the [third-party notices](../THIRD_PARTY_NOTICES.md). The current repository licence is [MMCL 1.1](../LICENSE.md); older development packages may still include MMCL 1.0. The 0.7.4 public beta includes MMCL 1.1 in all three components. Double-click **START HERE - Install.vbs**.
 5. Check the automatically detected game directory, or select the correct folder with Browse. Click Install Core Framework.
 6. If BepInEx is missing, approve the official download. Setup verifies the pinned SHA-256 before installation. A complete existing loader is preserved; conflicting or partial installations require attention.
 7. After setup completes, close it and launch through Steam.
