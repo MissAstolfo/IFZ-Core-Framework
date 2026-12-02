@@ -4,15 +4,15 @@
 
 One installer. Two optional gameplay mods. Independent management and recovery.
 
-> **Development status:** Public release in preparation. The current builds have been tested locally by the creator; downloadable public releases and automatic GitHub updates are not available yet.
+> **Development status:** Public beta candidate in preparation. Signed version notice and manifest verification have been tested locally; the 0.7.3 candidate and remote reinstallation still require Windows testing. Public downloads are not yet available.
 
 ## The collection
 
 | Component | Development version | Purpose |
 | --- | --- | --- |
-| IFZ Core Framework | 0.5.0 (setup package 0.5.0a) | Installation, dependency management and recovery |
-| Reclamation Arsenal | 0.8.5 | Expanded equipment, combat and squad progression |
-| Outbreak Command | 1.5.7 | Cheat menu and administrative controls |
+| IFZ Core Framework | 0.7.3 (candidate) | Installation, dependency management and recovery |
+| Reclamation Arsenal | 0.8.6 (candidate) | Expanded equipment, combat and squad progression |
+| Outbreak Command | 1.5.8 (candidate) | Cheat menu and administrative controls |
 
 Install either gameplay mod, both, or neither. No Steam Workshop subscription is required.
 
@@ -84,7 +84,7 @@ See the [compatibility guide](docs/COMPATIBILITY.md) for third-party mod authors
 
 **Do I need Steam Workshop?** No. The bundled packages install locally; internet is required for the BepInEx download if the loader is missing.
 
-**Does the manager automatically update from GitHub?** Not yet. Remote release discovery and verified updates are planned.
+**Does the manager automatically update from GitHub?** Signed GitHub notices and manifest checks are implemented. Fixed-version authenticated remote reinstallation is in testing. General version upgrades and framework self-updating are not available yet.
 
 **Can I use other mods?** The collection is designed to coexist with independent BepInEx plugins, but shared gameplay changes require testing.
 
