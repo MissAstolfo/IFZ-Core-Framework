@@ -12,6 +12,8 @@ One installer. Two optional gameplay mods. Independent management and recovery.
 
 In the release's Assets section, choose `IFZ_Core_Framework_0.7.4_Public_Beta_Candidate.zip`. The separate SHA-256 TXT file is for optional integrity verification. Do not download GitHub's automatically generated source-code archives for installation.
 
+**[Read the Steam Community Guide](https://steamcommunity.com/sharedfiles/filedetails/?id=3849514659)** — beginner-friendly setup instructions, mod features, troubleshooting and recovery.
+
 ## The collection
 
 | Component | Beta version | Purpose |
