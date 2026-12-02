@@ -1,0 +1,48 @@
+# Installation and recovery
+
+> Public release pending. These instructions describe the tested Windows development package layout; no public release is available yet.
+
+## Requirements
+
+- Infection Free Zone installed through Steam on Windows x64.
+- Reference tested game build: 0.26.11.21 10 BETA. Later game versions require separate testing.
+- BepInEx 5; the tested bootstrap version is 5.4.23.2.
+- A writable game installation and the local Windows .NET Framework C# compiler.
+- Internet access if BepInEx needs to be downloaded. Bundled gameplay installation works locally.
+- Linux, macOS and Steam Deck are not supported by this installer.
+
+## First-time setup
+
+1. Back up settlement saves outside the game and save directories. Close the game and map editor.
+2. When a public release becomes available, download its installer ZIP from the official repository's [Releases](https://github.com/MissAstolfo/IFZ-Core-Framework/releases) page.
+3. Extract the entire ZIP to a normal folder. Keep the Support folder beside the launcher.
+4. Read the [project licence](../LICENSE.md) and [third-party notices](../THIRD_PARTY_NOTICES.md). Double-click **START HERE - Install.vbs**.
+5. Check the automatically detected game directory, or select the correct folder with Browse. Click Install Core Framework.
+6. If BepInEx is missing, approve the official download. Setup verifies the pinned SHA-256 before installation. A complete existing loader is preserved; conflicting or partial installations require attention.
+7. After setup completes, close it and launch through Steam.
+
+## Install gameplay mods
+
+Press **F8** (default manager hotkey) at the main menu. Choose Reclamation Arsenal, Outbreak Command, both or neither. Approve only the desired packages and confirm installation. The game closes, the graphical installer runs, and the helper closes after success. Wait until Steam displays **Play**, then launch manually.
+
+Outbreak Command opens with **Insert** (default) inside a loaded settlement. Arsenal integrates into normal gameplay. No Workshop subscription is required.
+
+## Repair, uninstall and rollback
+
+Use the individual mod's Repair / reinstall or Uninstall control. Ordinary removal backs up known plugin files and assets, retains configurations and saves, and leaves unrelated plugins alone. Rollback is available under Advanced diagnostics when its journal and dependency checks permit it. Do not load a save while recovery is incomplete.
+
+Arsenal introduces persistent content and veteran data. Outbreak can make persistent save changes. Removing or downgrading a mod does not undo all gameplay changes. Use a compatible pre-mod backup or a new zone.
+
+## Restore vanilla game
+
+This is a separate, deliberately broad recovery option. It moves the entire BepInEx directory and recognised loader files to an IFZ-Mod-Recovery-* sibling backup, including unrelated BepInEx plugins and Core Framework itself. It does not intentionally modify saves or Workshop maps.
+
+After the helper closes, open Steam > game Properties > Installed Files > Verify integrity of game files. Launch manually. Other loaders, altered launch options or unknown extra files may require separate cleanup; Steam verification alone does not remove every extra file. Do not assume modded saves will load safely in vanilla.
+
+## Troubleshooting
+
+- If setup does not open, use Support/SETUP_DIAGNOSTICS.bat and keep its console open until the wizard finishes.
+- If a compiler or compatibility check fails, retain the exact error. Do not disable security software or change system-wide security policies.
+- For manager diagnostics, export BepInEx/IFZ_Core_Framework_Report.txt.
+- BepInEx/LogOutput.log and installation result files may help identify a failure. Review and redact personal information before sharing.
+- See the [compatibility guide](COMPATIBILITY.md) or [report a problem](https://github.com/MissAstolfo/IFZ-Core-Framework/issues/new/choose).
