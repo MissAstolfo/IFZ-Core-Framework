@@ -1,0 +1,5 @@
+IFZ-UPDATE-STATUS-1
+pending
+framework|0.6.0|Development preview: optional GitHub version notices and licence acceptance.
+arsenal|0.8.5|Current bundled content package.
+outbreak|1.5.7|Current bundled cheat menu package.
