@@ -2,6 +2,14 @@
 
 Development builds only. These entries document local testing and release candidates, not published releases.
 
+## Core Framework 0.7.4 — Final beta preparation
+
+- Corrected diagnostic comparisons to use the actual bundled versions.
+- Reuse parsed package versions and normalised standard plugin paths; skip routine helper checksum reads when the manager is hidden during gameplay.
+- Fresh integrity checks remain required before installation and recovery.
+- Retain both exact gameplay packages, MMCL 1.1 and existing recovery worker.
+- Separate creator signing and test plans from the player-facing package. Windows regression testing and public release are pending; general remote version upgrades and self-update are not available.
+
 ## Core Framework 0.7.3 / Arsenal 0.8.6 / Outbreak 1.5.8 — Public beta candidate
 
 - Include MMCL 1.1 and third-party notices in every distribution package.
