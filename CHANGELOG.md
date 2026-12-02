@@ -1,6 +1,13 @@
 # Changelog
 
-Development builds only. These entries document local testing and release candidates, not published releases.
+This changelog records the public beta and preceding development builds.
+
+## v0.7.4-beta — First public beta (2 December 2026)
+
+- [Release page](https://github.com/MissAstolfo/IFZ-Core-Framework/releases/tag/v0.7.4-beta).
+- Bundles Core Framework 0.7.4, Reclamation Arsenal 0.8.6 and Outbreak Command 1.5.8 under MMCL 1.1.
+- Local installation and signed version notice verification tested by the creator; all seven signature rejection and nine synthetic manifest parser tests passed.
+- Offline-first distribution. Remote reinstallation and third-party gameplay interoperability remain unverified. General version upgrades and framework self-updating are not available.
 
 ## Core Framework 0.7.4 — Final beta preparation
 
@@ -8,7 +15,7 @@ Development builds only. These entries document local testing and release candid
 - Reuse parsed package versions and normalised standard plugin paths; skip routine helper checksum reads when the manager is hidden during gameplay.
 - Fresh integrity checks remain required before installation and recovery.
 - Retain both exact gameplay packages, MMCL 1.1 and existing recovery worker.
-- Separate creator signing and test plans from the player-facing package. Windows regression testing and public release are pending; general remote version upgrades and self-update are not available.
+- Separate creator signing and test plans from the player-facing package. The creator subsequently verified the installed component versions, local installation, signature tests and live signed notices for the public beta; general remote version upgrades and self-update are not available.
 
 ## Core Framework 0.7.3 / Arsenal 0.8.6 / Outbreak 1.5.8 — Public beta candidate
 
