@@ -1,6 +1,17 @@
 # Changelog
 
-This changelog records the public beta and preceding development builds.
+This changelog records public releases and preceding development builds.
+
+## v0.7.6 — Public release (3 December 2026)
+
+- [Release page](https://github.com/MissAstolfo/IFZ-Core-Framework/releases/tag/v0.7.6).
+- Bundles Core Framework 0.7.6, Reclamation Arsenal 0.8.19 and Outbreak Command 1.6.9; standalone gameplay packages are also available.
+- Framework package versions, local install and repair references and integrity metadata aligned with the new gameplay releases. Remote package downloads disabled; historical signed notices retained.
+- Installer acceptance is case-insensitive and ignores surrounding whitespace.
+- Arsenal: corrected veteran resistance stacking, early-game and specialist infected balance, exact test spawning, weapon display rounding and four-skill capacity; expanded combat diagnostics and character sheet support.
+- Outbreak: optional combat history recording, exact infected test spawning and night-aware sequential native combat test batches. Test batches do not restore supplies, health or progression between waves.
+- Reduced optional diagnostic overhead by default on new installations; existing configurations and gameplay identifiers retained.
+- Creator verified the gameplay release candidates in game and checked the updated framework manager. Revised installer acceptance and exhaustive compatibility are not independently certified.
 
 ## v0.7.4-beta — First public beta (2 December 2026)
 
