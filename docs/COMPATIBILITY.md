@@ -1,8 +1,10 @@
 # Compatibility and interoperability
 
-The current development baseline was tested by the creator on Windows x64, Steam game build 0.26.11.21 10 BETA, with BepInEx 5.4.23.2. This is not a guarantee for newer builds, other operating systems or unspecified third-party mods.
+The public release baseline (Core Framework 0.7.6, Reclamation Arsenal 0.8.19, Outbreak Command 1.6.9) uses the reference environment tested by the creator on Windows x64, Steam game build 0.26.11.21 10 BETA, with BepInEx 5.4.23.2. This is not a guarantee for newer builds, other operating systems or unspecified third-party mods.
 
 Both gameplay mods can run together or independently; Core Framework can run without either. Neither gameplay mod declares a hard dependency on the other or on Core Framework.
+
+Remote package downloads are disabled in Core Framework 0.7.6. Historical signed notices do not authorize newer remote packages; use the bundled local packages.
 
 ## Stable plugin IDs
 
