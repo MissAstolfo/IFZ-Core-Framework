@@ -12,7 +12,7 @@ One installer. Two optional gameplay mods. Independent management and recovery.
 
 In the release's Assets section, choose `IFZ_Core_Framework_0.7.6_Release.zip` (recommended). It includes both optional gameplay mods. Standalone downloads `Reclamation_Arsenal_0.8.19_Release.zip` and `Outbreak_Command_1.6.9_Release.zip` are also provided for existing compatible BepInEx installations. Do not download GitHub's automatically generated source-code archives for installation.
 
-**[Read the Steam Community Guide](https://steamcommunity.com/sharedfiles/filedetails/?id=3849514659)** — beginner-friendly setup instructions, mod features, troubleshooting and recovery. The guide may still describe the previous beta while it is being updated.
+**[Read the Steam Community Guide](https://steamcommunity.com/sharedfiles/filedetails/?id=3849514659)** — beginner-friendly setup instructions, mod features, troubleshooting and recovery. Updated for the public release.
 
 ## The collection
 
@@ -95,7 +95,7 @@ See the [compatibility guide](docs/COMPATIBILITY.md) for third-party mod authors
 
 **Do I need Steam Workshop?** No. The bundled packages install locally; internet is required for the BepInEx download if the loader is missing.
 
-**Does the manager automatically update from GitHub?** Signed historical notices may still display older published versions. Remote package downloads are disabled in 0.7.6; use bundled local packages for repair and reinstallation. General version upgrades and framework self-updating are not available.
+**Does the manager automatically update from GitHub?** Authenticated signed release notices report the published versions; version checking is read-only. Remote package downloads are disabled in 0.7.6; use bundled local packages for repair and reinstallation. General version upgrades and framework self-updating are not available.
 
 **Can I use other mods?** The collection is designed to coexist with independent BepInEx plugins, but shared gameplay changes require testing.
 
