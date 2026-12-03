@@ -4,23 +4,23 @@
 
 One installer. Two optional gameplay mods. Independent management and recovery.
 
-> **Public beta — 2 December 2026:** Version 0.7.4-beta is the first public release. Use the bundled local packages; experimental remote reinstallation, general automatic upgrades and framework self-updating are not ready for production.
+> **Public release — 3 December 2026:** Core Framework 0.7.6 bundles Reclamation Arsenal 0.8.19 and Outbreak Command 1.6.9. Use the bundled local packages. Remote package downloads are disabled in this release; general automatic upgrades and framework self-updating are not available.
 
 ## Download
 
-**[Download the Public Beta (v0.7.4-beta)](https://github.com/MissAstolfo/IFZ-Core-Framework/releases/tag/v0.7.4-beta)**
+**[Download the Public Release (v0.7.6)](https://github.com/MissAstolfo/IFZ-Core-Framework/releases/tag/v0.7.6)**
 
-In the release's Assets section, choose `IFZ_Core_Framework_0.7.4_Public_Beta_Candidate.zip`. The separate SHA-256 TXT file is for optional integrity verification. Do not download GitHub's automatically generated source-code archives for installation.
+In the release's Assets section, choose `IFZ_Core_Framework_0.7.6_Release.zip` (recommended). It includes both optional gameplay mods. Standalone downloads `Reclamation_Arsenal_0.8.19_Release.zip` and `Outbreak_Command_1.6.9_Release.zip` are also provided for existing compatible BepInEx installations. Do not download GitHub's automatically generated source-code archives for installation.
 
-**[Read the Steam Community Guide](https://steamcommunity.com/sharedfiles/filedetails/?id=3849514659)** — beginner-friendly setup instructions, mod features, troubleshooting and recovery.
+**[Read the Steam Community Guide](https://steamcommunity.com/sharedfiles/filedetails/?id=3849514659)** — beginner-friendly setup instructions, mod features, troubleshooting and recovery. The guide may still describe the previous beta while it is being updated.
 
 ## The collection
 
-| Component | Beta version | Purpose |
+| Component | Release version | Purpose |
 | --- | --- | --- |
-| IFZ Core Framework | 0.7.4 | Installation, dependency management and recovery |
-| Reclamation Arsenal | 0.8.6 | Expanded equipment, combat and squad progression |
-| Outbreak Command | 1.5.8 | Cheat menu and administrative controls |
+| IFZ Core Framework | 0.7.6 | Installation, dependency management and recovery |
+| Reclamation Arsenal | 0.8.19 | Expanded equipment, combat and squad progression |
+| Outbreak Command | 1.6.9 | Cheat menu and administrative controls |
 
 Install either gameplay mod, both, or neither. No Steam Workshop subscription is required.
 
@@ -47,6 +47,7 @@ Expand the equipment and progression systems of Infection Free Zone.
 - Custom artwork, scavenging and crafting changes.
 - Optional experimental infected evolution, including Runner, Bruiser, Stalker, Armoured Infected, Juggernaut and Apex Alpha variants.
 - Individual soldier levels 1–10 and a catalogue of 40 veteran boons: 25 Small, 10 Medium and 5 Max.
+- Four-skill capacity and an individual character sheet (F7 while hovering over a squad member portrait).
 - A fifth squad slot unlocks when four members reach level 10; normal replenishment is required.
 
 Arsenal integrates into ordinary gameplay and does not require Outbreak Command.
@@ -59,7 +60,7 @@ An optional cheat menu for players who want more control over their settlement.
 - Grant squad skills and control individual veteran progression when Arsenal is installed.
 - Accelerate construction, research, crafting and other supported operations.
 - Manage storage and squad automation.
-- Export on-demand diagnostic reports.
+- Export on-demand diagnostic reports and optionally record combat or run native combat test batches in disposable saves. Test batches are sequential attrition, not independent restored trials.
 
 Open the cheat menu with **Insert** by default in a loaded settlement. Arsenal-exclusive features require Arsenal; the rest of Outbreak works independently.
 
@@ -73,6 +74,10 @@ Open the cheat menu with **Insert** by default in a loaded settlement. Arsenal-e
 6. After installation completes and the helper closes, press **Play** in Steam.
 
 See the [installation and recovery guide](docs/INSTALLATION.md) for requirements and troubleshooting.
+
+## Performance and stability
+
+Optional load profiling and automatic combat recording are disabled by default in new installations. Existing configuration preferences are preserved; disable unwanted diagnostics manually if upgrading from a test build.
 
 ## Compatibility and safety
 
@@ -90,7 +95,7 @@ See the [compatibility guide](docs/COMPATIBILITY.md) for third-party mod authors
 
 **Do I need Steam Workshop?** No. The bundled packages install locally; internet is required for the BepInEx download if the loader is missing.
 
-**Does the manager automatically update from GitHub?** Signed GitHub notices and manifest checks are implemented. Fixed-version authenticated remote reinstallation is in testing. General version upgrades and framework self-updating are not available yet.
+**Does the manager automatically update from GitHub?** Signed historical notices may still display older published versions. Remote package downloads are disabled in 0.7.6; use bundled local packages for repair and reinstallation. General version upgrades and framework self-updating are not available.
 
 **Can I use other mods?** The collection is designed to coexist with independent BepInEx plugins, but shared gameplay changes require testing.
 
